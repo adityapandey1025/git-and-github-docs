@@ -12,7 +12,27 @@ git config --global user.name "Your Name"
 git config list
 ```
 4. Set us SSH keys . [Open GitHub](https://github.com) then go to settings and then SSH keys and follow it.
-5. *git remote -v* : Used to tell us the remote location where commit will added(generally location to github repo)
+* Paste the below code in terminal
+```Terminal
+ssh-keygen -t ed25519 -C "your_email@example.com"
+```
+* Now this will shown to your terminal : *Generating public/private ALGORITHM key pair* 
+
+* Now   this will shown to your terminal :*Enter file in which to save the key (/c/Users/YOU/.ssh/id_ALGORITHM)*  :[Press enter]
+
+* Now this will shown to Your terminal :
+> Enter passphrase (empty for no passphrase): [Type a passphrase]
+   Enter same passphrase again: [Type passphrase again]
+
+* Now use below command to read content of the public git folder and copy it.
+```shell
+ clip < ~/.ssh/id_ed25519.pub
+# Copies the contents of the id_ed25519.pub file to your clipboard
+```
+ *  Follow this step Finally. ![[Pasted image 20250826200018.png]]
+
+
+ 4. *git remote -v* : Used to tell us the remote location where commit will added(generally location to github repo)
 ```Terminal
 git remote -v
 ```
